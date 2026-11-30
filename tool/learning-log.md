@@ -509,7 +509,18 @@ new GeoJSON(someGeojsonFeature, { // creates the Geojson feature
 
 * I wonder if other maps use these features 
 
-* Im going to try and play around with these different zoom features in jsbin when I have the time 
+* Im going to try and play around with these different zoom features in jsbin when I have the time
+
+## LL5 
+
+* today I decided to look more into the [layer groups and layers]() documentation to see how I could change some map layers and filter out map locations based off of what the user would want
+
+* In some situations, you may want to add or remove the given layers that you are added. A way to fix this issue is to create a seperate variable that contains the different variables that you added into an array that way so that those specific markers are organized. These markers can be organized based on the variable you are given
+EX:
+```js
+```  
+
+*  
 
 <!--
 * Links you used today (websites, videos, etc)
