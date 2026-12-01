@@ -370,6 +370,8 @@
 
 
        * I'm going to try and add the location tracker for my next learning log and also try to customize the website a bit. I might also try and learn more about how creating a gps might work in more detail.
+
+       
 <!--
 * Links you used today (websites, videos, etc)
 * Things you tried, progress you made, etc
