@@ -517,16 +517,11 @@ new GeoJSON(someGeojsonFeature, { // creates the Geojson feature
 
 * In some situations, you may want to add or remove the given layers that you are added. A way to fix this issue is to create a seperate variable that contains the different variables that you added into an array that way so that those specific markers are organized. These markers can be organized based on the variable you are given
 EX:
+
 ```js
 ```  
 
-*  
-
-
-       * I'm going to try and add the location tracker for my next learning log and also try to customize the website a bit. I might also try and learn more about how creating a gps might work in more detail.
-
-       
-
+* I'm going to try and add the location tracker for my next learning log and also try to customize the website a bit. I might also try and learn more about how creating a gps might work in more detail.
 
 <!--
 * Links you used today (websites, videos, etc)
