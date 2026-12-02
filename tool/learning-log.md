@@ -513,13 +513,55 @@ new GeoJSON(someGeojsonFeature, { // creates the Geojson feature
 
 ## LL5 
 
-* today I decided to look more into the [layer groups and layers]() documentation to see how I could change some map layers and filter out map locations based off of what the user would want
+* today I decided to look more into the [layer groups and layers](https://leafletjs.com/examples/layers-control/) documentation to see how I could change some map layers and filter out map locations based off of what the user would want
 
-* In some situations, you may want to add or remove the given layers that you are added. A way to fix this issue is to create a seperate variable that contains the different variables that you added into an array that way so that those specific markers are organized. These markers can be organized based on the variable you are given
+* In some situations, you may want to add or remove the given layers that you are added. A way to fix this issue is to create a seperate variable that contains the different variables that you added into an array that way so that those specific markers are organized. These markers can be organized based on the variable you are given.
 EX:
 
 ```js
+const ittleton = new Marker([39.61, -105.02]).bindPopup('This is Littleton, CO.'), // first marker
+		  denver = new Marker([39.74, -104.99]).bindPopup('This is Denver, CO.'), //second marker 
+		  aurora = new Marker([39.73, -104.8]).bindPopup('This is Aurora, CO.'), //third marker 
+    	golden = new Marker([39.77, -105.23]).bindPopup('This is Golden, CO.'); // fourth marker 
+
+      const cities = new LayerGroup([littleton, denver, aurora, golden]); // markers are stored in a seperate variable
 ```  
+
+* You can also control what layers you want to use in your map. Most of the layers consist of **base layers** which can only be seen once inside of your map. EX: tile layers. The second layer is called the overlays which are the inclusion of items or things that you want to add to your map. So you could add a different map background to your tile layer and create a toggle button that would make it so that you can switch between different kinds of maps. 
+
+Heres the document example:
+```js
+const osm = new TileLayer('https://tile.openstreetmap.org/{z}/{x}/{y}.png', {  // osm tile layer(realistic steep map)
+	maxZoom: 19,
+	attribution: '&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a>'  // copyrights
+});
+
+const osmHOT = new TileLayer('https://{s}.tile.openstreetmap.fr/hot/{z}/{x}/{y}.png', { / c // hot tile layer(shows temp of locations)
+	maxZoom: 19,
+	attribution: '&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> contributors, Tiles style by <a href="https://www.hotosm.org/"  target="_blank">Humanitarian OpenStreetMap Team</a> hosted by <a href="https://openstreetmap.fr/" target="_blank">OpenStreetMap France</a>'});//copyrights 
+
+const map = new LeafletMap('map', {
+	center: [39.73, -104.99],
+	zoom: 10,
+	layers: [osm, cities] //the map will contain these two given layers in one overlay that swirtch on and off
+}); 
+```
+
+* you also need to create two objects/variables that will contain base layers on one, and layer groups on another. Inside of these variables the given maps/keys are shown which allows for the text of the controls while the corresponding values (e.g osm, hot etc...) are the refrencing point for the layer which allows it to change the map background 
+
+EX:
+```js
+ const baseMaps = {
+	"OpenStreetMap": osm, // corresponding value 
+	"OpenStreetMap.HOT": osmHOT // corresponding value 
+};
+
+const overlayMaps = {
+	"Cities": cities // corresponding value for overlay 
+};
+```
+
+* After that, I decided to test out more with the use of overlays in my project to see how it would function 
 
 * I'm going to try and add the location tracker for my next learning log and also try to customize the website a bit. I might also try and learn more about how creating a gps might work in more detail.
 
