@@ -563,7 +563,23 @@ const overlayMaps = {
 
 * After that, I decided to test out more with the use of overlays in my project to see how it would function 
 
+1. I first made 5 different markers that showed the 5 boroughs of brooklyn, staten island, queens, the bronx, and Manhattan 
+
+```js
+ L.marker([40.8448, -73.8648]).bindPopup("the Bronx")
+ L.marker([40.6782, -73.9442]).bindPopup("Brooklyn")
+ L.marker([40.7831, -73.9712]).bindPopup("Manhattan")
+ L.marker([40.7282, -73.7949]).bindPopup("Queens")
+ L.marker([40.7831, -73.9712]).bindPopup("Staten Island ")
+```
+
+2.  After that, I copy and pasted the code for the different layer controls
+
 * I'm going to try and add the location tracker for my next learning log and also try to customize the website a bit. I might also try and learn more about how creating a gps might work in more detail.
+
+* Im not sure on how to create a layer group for markers so I might need to research more about it
+
+* today I decided to mainly focus on just tinkering with my tool and trying to include a GPS system, a tracker, and if possible, a layer group from saturday to sunday
 
 <!--
 * Links you used today (websites, videos, etc)
