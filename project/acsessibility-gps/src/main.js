@@ -35,6 +35,23 @@ L.marker([40.7831, -73.9712]) // changing these given coordinates changed the po
 .bindPopup('Staten Island')
 .openPopup();
 
+function onLocationFound(e) { // this determines where the user location will be
+var radius = e.accuracy;
+
+L.marker(e.latlng).addTo(map)
+.bindPopup("You are within " + radius + " meters from this point").openPopup();
+
+L.circle(e.latlng, radius).addTo(map);
+}
+
+function onLocationError(e) { // this will give an error message to the user if the location cannot be found
+alert(e.message);
+}
+
+map.on('locationerror', onLocationError);
+
+map.on('locationfound', onLocationFound);
+
 /*
  L.marker([40.8448, -73.8648]).bindPopup("the Bronx")
  L.marker([40.6782, -73.9442]).bindPopup("Brooklyn")
