@@ -156,8 +156,6 @@ EX: [15,60] = indian ocean, [40.7, -74] = new york
 * I'm not really sure how to precisely locate these positions.
 * I'm going to try to look more into the different types of leaflet commands and how they work
 
-
-
 * I decided to look more into how to properly locate coordinates using the CRF coordinate system
 * I found a article from a organization called [QGIS](https://docs.qgis.org/3.44/en/docs/gentle_gis_introduction/coordinate_reference_systems.html)
 * Basically, how it works is that maps are put into map projections which are when maps change from 3d to 2d.
@@ -597,7 +595,21 @@ const overlayMaps = {
 
 * Im still stumped on how to add a location tracker to my javascript because I dont have any html to put the rest of the location tracker code
 
-* Im going to work more on tinkering with all these topics that Ive learned and see if I could fix the location tracker issues
+* Im going to work more on tinkering with all these topics that Ive learned and see if I can fix the location tracker issues
+
+* Today I still was tinkering with the things that ive learned in leaflet and if possible to try and fix the location tracker issues and save including a gps for another time
+
+* The only thing I was really missing was just an inclusion of a different line of code in my learning log that uses ``map.locate`` to locate the location of the user. The main issue is that the example that I worked on made it so that there was an estimate of how far the user was from their location rather then their location being specifically added so I didnt need to add anything to my html
+
+* So I added the code into my html to see if the location was at least working and the code did work, but I wanted to make some changes to how the location would be tracked. So instead of having the full code that creates a variable called ``radius`` and the ``new circle`` marker, I just removed those lines of code and kept the rest the same, that way so that users location is exact and precise 
+
+* To finish up my tinkering I just added a few changes to coordinates for the five burrows and made the locations more precise. 
+
+* im going to try and learn more about making a gps because it still feels like a complicated process and most of the repositories that ive used arent really helpful so im gonna have to go more in depth on the topic of a gps. 
+
+## LL6 
+
+* 
 
 <!--
 * Links you used today (websites, videos, etc)
