@@ -104,10 +104,10 @@ EX:
 * Although you only need to add this, you can also include markers to allow for more detail. In the document example, a function is created that uses the radius to determine how far in a specific amount of meters that you would be away from your house and ends it off with an error message just in case the location cannot be determined
 EX:
 ```js
-code for head of html:
+// code for head of html:
 map.locate({setView: true, maxZoom: 16});
 
-code for javascript:
+// code for javascript:
 function onLocationFound(e) { // this determines where the user location will be
 var radius = e.accuracy;
 
@@ -301,12 +301,12 @@ scrollwheelZoom: true // this will make it so that the user can use the scrollwh
 * I'm still not sure on how I would add this onto an app and im a little confused on how to even make an app on a mobile device  
 
 ## LL3
-* I decided to keep looking into the code about GPS tracking so I forked a repository that I looked at my second learning log called [leaflet-gps]() which has a starter package for creating a location tracker               button.
+* I decided to keep looking into the code about GPS tracking so I forked a repository that I looked at my second learning log called [leaflet-gps]() which has a starter package for creating a location tracker button.
 * I first looked into the next set of code for the GPS tracker to learn more about how the code works
-* I noticed that there's an ``option`` function which basically works like a setting feature for a leaflet. It basically lets you turn off or on different settings on the leaflet by including a true or false               statement. The rest of the code is css.
-* For most of the code, it's mainly just code that's meant for creating the GPS that checks when the location button is clicked on. If this is true, then it searches for the user's location and sends the map to             where they last were. If the user location cannot be found, then the user will be given an error stating that the location is not defined.
+* I noticed that there's an ``option`` function which basically works like a setting feature for a leaflet. It basically lets you turn off or on different settings on the leaflet by including a true or false statement. The rest of the code is css.
+* For most of the code, it's mainly just code that's meant for creating the GPS that checks when the location button is clicked on. If this is true, then it searches for the user's location and sends the map to where they last were. If the user location cannot be found, then the user will be given an error stating that the location is not defined.
 * now that I understood how the lines of code worked. I focused more on looking into what each command in the leaflet does in the code.
-* I did a quick google search on the different commands in leaflet and I found a website called [yourdevkit](https://yourdevkit.com/cheat-sheet/leaflet) which basically functions as a little cheat sheet that               helps with creating different parts in leaflet such as buttons, setting up maps, navigation, geolocation, adding controls,  using plugins, JSON etc...
+* I did a quick google search on the different commands in leaflet and I found a website called [yourdevkit](https://yourdevkit.com/cheat-sheet/leaflet) which basically functions as a little cheat sheet that helps with creating different parts in leaflet such as buttons, setting up maps, navigation, geolocation, adding controls,  using plugins, JSON etc...
 Here's the new things that I learned:
 
 ```js
@@ -333,7 +333,7 @@ var geojsonLayer = L.geoJSON // creates a GeoJSON(set of map features) layer
 `L.pluginName().addTo(map);` // implements the plugin to your code
 ```
 
-* After this, I decided to make a website that uses the topics that I learned about from leaflet to create a website that has a map covering the entire screen and including a button that makes it so that when the          user clicks on the given button, their location will be tracked. If I have the time, I might try also including a GPS system if I get the time.
+* After this, I decided to make a website that uses the topics that I learned about from leaflet to create a website that has a map covering the entire screen and including a button that makes it so that when the user clicks on the given button, their location will be tracked. If I have the time, I might try also including a GPS system if I get the time.
 
 1. I first did the same steps that I first did by creating a defined variable called ``map`` then using ``L.map(`map`)`` then changing the positioning to New York using the ``.setview`` which changes the                    coordinate and the zoom in amount when the map is opened.
 
@@ -345,13 +345,13 @@ var geojsonLayer = L.geoJSON // creates a GeoJSON(set of map features) layer
 
 5. Finally I included an error message to make sure that if the user location is not found, then an error will show up stating that the location is not defined
 
-* Unfortunately I ended up running into a problem while trying to load everything up. The map didn't pop up on the website. So I did a search as to why my code was doing this and it was because the addition of a           map used ``LeafletMap`` to create the map location and I also added tileLayer. But with leaflets newest version, you must include ``L.map`` in order for the command to work. The same rule applies for adding              tile layers and every other addition. Another issue was that for adding tile layers, I didn't need to include the variable ``new`` before applying it. I just need to add ``L.tileLayer`` and include the link to           the map from there.
+* Unfortunately I ended up running into a problem while trying to load everything up. The map didn't pop up on the website. So I did a search as to why my code was doing this and it was because the addition of a map used ``LeafletMap`` to create the map location and I also added tileLayer. But with leaflets newest version, you must include ``L.map`` in order for the command to work. The same rule applies for adding              tile layers and every other addition. Another issue was that for adding tile layers, I didn't need to include the variable ``new`` before applying it. I just need to add ``L.tileLayer`` and include the link to the map from there.
 
 * I want to try making a more simple system that does not require a button and just takes the user to their location right away and includes a GPS system when I get the time.
 
 * today I focused more on learning about how to add leaflet code within my IDE because I still had been struggling with figuring out why my code wasn't popping up when I used http-server
 
-* I looked more into the basics on the installation of leaflet to see if I was missing something. I noticed that for using npm/Node.js package manager, you needed to make sure to install [Vite]                            (https://vite.dev/guide/) which is a build tool that helps in more quicker, and intuitive development experiences. So I decided to try it out and see what would happen. 
+* I looked more into the basics on the installation of leaflet to see if I was missing something. I noticed that for using npm/Node.js package manager, you needed to make sure to install [Vite](https://vite.dev/guide/) which is a build tool that helps in more quicker, and intuitive development experiences. So I decided to try it out and see what would happen. 
 
 * I first deleted all the leaflet installation files to start over again. Then I installed vite in my project folder by using ``npm create vite@latest``. Lastly, I then added the npm installation for                       ``leaflet.js`` and put it in my leaflet-installation file.
 
@@ -372,7 +372,7 @@ var geojsonLayer = L.geoJSON // creates a GeoJSON(set of map features) layer
 ### LL4 
 * Today I decided to look more into the inclusion of a gps which although I already learned about  I still wanted to find a more in depth and straight foward method. 
 
-* I came across a youtube video that gives examples of different routing methods that can be used in leaflet while also giving a link to a github repository that         has a more precise method of routing locations. Heres what I learned 
+* I came across a [youtube video](https://youtu.be/VVj1LeHDd8U?si=Zr6ZJKUIxa2C1Z22) that gives examples of different routing methods that can be used in leaflet while also giving a link to a github repository that   as a more precise method of routing locations. Heres what I learned 
 
 1. to manually create a route, use ``L.routing.control({})`` which will create a control that deternmines a starting marker and a end marker. Inside this control, include the waypoints of two different latitude coordinates which is set up with ``L.latling()`` and after that, a manual routing machine is made
 * after that, I tried to change the coordinate position that way so that it would locate itself somewhere else
@@ -573,13 +573,31 @@ const overlayMaps = {
  L.marker([40.7831, -73.9712]).bindPopup("Staten Island ")
 ```
 
-2.  After that, I copy and pasted the code for the different layer controls
+2.  After that, I copy and pasted the code for the different layer controls from the leaflet layer groups and layer controls documentation 
 
 * I'm going to try and add the location tracker for my next learning log and also try to customize the website a bit. I might also try and learn more about how creating a gps might work in more detail.
 
 * Im not sure on how to create a layer group for markers so I might need to research more about it
 
-* today I decided to mainly focus on just tinkering with my tool and trying to include a GPS system, a tracker, and if possible, a layer group from saturday to sunday
+* today I decided to mainly focus on just tinkering with my tool and trying to include a GPS system, a tracker, and if possible, a layer group from saturday to sunday 
+
+1. first I set the location of the map set view to new york which has a lattitude of ``40.71427°`` and a longitude of ``-74.00597°``  using ``.setView`` 
+
+2. Then I included the L.routing.control that I learned about in my learning log number four but unfortunately that didnt work. What I needed to do was use the github repository from the youtube video that way so that the line of code would work. 
+
+3. Because of this problem, I went back to the youtube video and looked at the link to the repository. Instead of cloning the repository, I used ``npm install`` to install the repository to my IDE and inside of my project folder to see if it would work 
+
+4. I looked more into the repository and realized that there is no longer any changes being made so I needed to find a different way to create a gps function
+
+5. I then decided to then focus on creating five different markers that show the different locations of each of the five burrows in new york. 
+
+6. Unfortunately that didnt work so I tried changing L.marker to ``new L.marker`` then included the locations from there, but unfortunately that didnt work either. So instead I decided to just include ``new marker`` but that didnt work either. Instead of doing that, I decided to include the code in a different manner and putting ``.addTo(map)`` in my code to see if it would work and it ended up working 
+
+7. I then decided to then include a location tracker based on what I learned on my first and second learning logs. I did this by including a function with the parameter of ``e`` that would then create a leaflet marker and a circle that would be added to the map in the form of a function. unfortunately, I was missing an index.html because I also needed to include some parts of code inside of an index.html so I decided to call it a day for today. 
+
+* Im still stumped on how to add a location tracker to my javascript because I dont have any html to put the rest of the location tracker code
+
+* Im going to work more on tinkering with all these topics that Ive learned and see if I could fix the location tracker issues
 
 <!--
 * Links you used today (websites, videos, etc)
