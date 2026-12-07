@@ -609,7 +609,18 @@ const overlayMaps = {
 
 ## LL6 
 
-* 
+* This week im going to mainly focus on learning how to make a functioning gps and try and implement it onto my project. 
+
+* I first searched up ``simple leaflet gps tracker`` but it was only showing how to track the users location which was not very helpful 
+
+* So I decided to look into leaflets documentation to see if there were any commands or lines of code that may function as a gps. 
+
+* I couldnt really find any information from leaflets documentation, so I decided to look outside of leaflets gps and typed something more specific along the lines of ``leaflet routing-machine`` because a leaflet gps tracker isnt really specific and routing-machines are completely different compared to gps trackers 
+
+* I found an [article](https://dev.to/geoapify-maps-api/how-to-visualize-and-style-routes-on-a-leaflet-map-4ljk#the-goal-professional-route-styling) that has a step by step process on how to visualize and style routes from leaflet 
+
+1. The first step is to plan out the goals that you have for creating the website such as 
+
 
 <!--
 * Links you used today (websites, videos, etc)
