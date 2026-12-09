@@ -619,7 +619,23 @@ const overlayMaps = {
 
 * I found an [article](https://dev.to/geoapify-maps-api/how-to-visualize-and-style-routes-on-a-leaflet-map-4ljk#the-goal-professional-route-styling) that has a step by step process on how to visualize and style routes from leaflet 
 
-1. The first step is to plan out the goals that you have for creating the website such as 
+1. The first step is to plan out the goals that you have for creating the website, in this case I just want to add a working gps system with nothing else 
+
+2. the next step is to create the map which is what I already did, it only requires the creation of a map variable then the inclusion of a street map link 
+
+3. next the route of the map needs to be fetched. This means that the begining route is first stored in the form of a url that acts as the starting position of the map. This route url is then stored in a seperate function that fetches the route url and creates the features of the route 
+
+4. then, render the given route using ``L.geoJSON`` feature using given styling options. These options usually involve changing the route color, route width,  opacity, and line cap/curviture of the edges in each route 
+
+5. this step is optional, but you can also include shadows that way so that the markers can pop out more 
+
+6. lastly, you can also include custom markers in the form of changing icon settings in the form of changing urls that change icons, opacity, size, and anchoring of popups 
+
+*  Im going to try and implement this to my project and also try and learn more and look into including apps but that step is optional 
+
+* im wondering about how I could use the user location to create a route from a specific destination. I also want to see how I could make a searchbar to make it so that the user chooses the location because this map is kind of a rough draft. 
+
+*
 
 
 <!--
