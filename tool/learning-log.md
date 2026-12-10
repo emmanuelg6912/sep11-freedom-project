@@ -635,7 +635,29 @@ const overlayMaps = {
 
 * im wondering about how I could use the user location to create a route from a specific destination. I also want to see how I could make a searchbar to make it so that the user chooses the location because this map is kind of a rough draft. 
 
-*
+* Today I decided to look more in depth about app implementation and how to include a map on android and ios if possible
+
+* if you want to make a simple app(not really an app) on ios, you can create a book mark which will set the website to your homescreen. The only flaw is that you would need internet in order for the app to be working 
+
+* I decided to search up ``how to create an app`` and saw a blog from a website called (GoodBarber)[https://www.goodbarber.com/blog/how-to-make-an-app/#1-get-your-app-idea-on-paper] that states the seven steps to creating a prototype app 
+
+1. define your app idea
+
+2. choose where your app will run 
+
+3. choose how you want to build it 
+
+4. Build and plan out your app. You can do this through websites that allow for app design and brainstorming of app features 
+
+5. publish in the app store 
+
+6. create continuous updates and fix problems from user feedback 
+
+* I wanna try to make a brainstorm of how I want the build the app and maybe brainstorm some features I would like to add by friday 
+
+* What I want to know is what websites have starter builds that arent so costly? 
+
+* Today I decided to plan out the building of a starter app if I would start working on it and tinker with the routing-machine that I learned how to use on wednesday.  
 
 
 <!--
