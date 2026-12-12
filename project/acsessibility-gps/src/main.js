@@ -50,6 +50,21 @@ map.on('locationerror', onLocationError);
 
 map.on('locationfound', onLocationFound);
 
+const routingUrl = `https://api.geoapify.com/v1/routing?waypoints=${waypoints.map(w => `${w.lat},${w.lon}`).join("|")}&mode=drive&apiKey=${API_KEY}`;
+
+function fetchRoute() {
+    fetch(routingUrl)
+        .then(res => res.json())
+        .then(data => {
+            if (data.features?.length > 0) {
+                routeFeature = data.features[0];
+                renderRoute(routeFeature);
+                renderMarkers();
+                fitBounds();
+            }
+        });
+}
+
 /*
  L.marker([40.8448, -73.8648]).bindPopup("the Bronx")
  L.marker([40.6782, -73.9442]).bindPopup("Brooklyn")

@@ -663,11 +663,21 @@ heres the website I decided to use:
 
 [wireframe](https://wireframe.cc/)
 
-* I decided to first add a sort of loading screen at the begining which would lead to showing the map with a search bar on the side. I also included a setting feature that would change what the map would look like from a switch setting if possible for my actual draft. And lastly I made it so that the map was located in the middle and 
+* I decided to first add a sort of loading screen at the begining which would lead to showing the map with a search bar on the side. I also included a setting feature that would change what the map would look like from a switch setting if possible for my actual draft. And lastly I made it so that the map was located in the middle and that there would be a drop down button that will show the given directions. 
 
-![]()
+![image](../tool/leaflet-images/mobile-app-draft.png)
 
+* Since I was done with the draft, I decided to work on adding a routing machine based on what I learned on thursday
 
+1. first I needed to make an api key to allow for the implementation of a routing machine. So I went to a website called [geoapify](https://www.geoapify.com/) and needed to sign up. So I signed up using github 
+
+2. Then I made an api key using 
+
+3. next, I followed the same steps as I did with the blog post instructions, such as adding the api key to javascript, including functions to fetch the given route. But 
+
+4. For the last step I decided to instead add a change in options such as changing the color of the markers, making the route more longer, including more markers, and changing the opacity of the markers and lines to find options that felt good for me and I finished it up by checking to see if it was working 
+
+* Now that I have a website that currently has all the features I need, I want to try and make the navigation system work based on user input instead of it working for. So im going to llok more into Geoapify to see if theres anything I can learn off of it. 
 
 
 <!--
