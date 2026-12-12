@@ -659,6 +659,16 @@ const overlayMaps = {
 
 * Today I decided to plan out the building of a starter app if I would start working on it and tinker with the routing-machine that I learned how to use on wednesday.  
 
+heres the website I decided to use:
+
+[wireframe](https://wireframe.cc/)
+
+* I decided to first add a sort of loading screen at the begining which would lead to showing the map with a search bar on the side. I also included a setting feature that would change what the map would look like from a switch setting if possible for my actual draft. And lastly I made it so that the map was located in the middle and 
+
+![]()
+
+
+
 
 <!--
 * Links you used today (websites, videos, etc)
