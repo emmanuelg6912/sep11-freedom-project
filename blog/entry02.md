@@ -55,17 +55,23 @@ npm run dev
 
 ### tinker 3 
 
-### Engineering design process 
+My last tinker was mainly focused on creating and using a leaflet routing machine 
 
+### Engineering design process/EDP
+
+I am currently in the second to third engineering design process. Now Im currently researching more into my tool and Im currently learning about how to make a routing-machine, aswell as learning how to add different styles and using different controls in leaflet. Im also currently starting to brainstorm possible ideas for how my project may look like, what parts of my tool I will be using, and how I want the layout to look like. Im still currently brainstoriming a possible solution for how my project will look like but im also slowly starting to plan out and draft what I want my website to look like and plan out a possible solution to my problem. 
 
 
 ### skills/takeways 
 
+* the skills that I need to have in order to be successful in this project is **How to learn**, **growth mindset**, and **embracing faliure** for this project to be sucsessful I have to be able to learn how to make changes to my code and setups because in my first tinker, I needed to completely change my code setup in my IDE in order for leaflet to be working so making sure that im consistent with my learning is important. Having a growth mindset is also important because tinkering with my tool comes with alot of errors and debugging that can make learning my tool difficult. But getting help from classmates, teachers, and websites, can make tinkering less draining and allows me to grow my skills as I keep learning my tool. Embracing faliure was also another important skill because being able to use failure as a form of improvement helps me have a better growth mindet and can make tinkering rewarding in a way through the constant falures that I may face in the future. 
 
 ### sources
 
 [leaflet installation](https://leafletjs.com/install.html)
 [how to install vite](https://vite.dev/)
+[]()
+[]()
 
 [Previous](entry01.md) | [Next](entry03.md)
 
