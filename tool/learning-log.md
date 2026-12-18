@@ -671,7 +671,7 @@ heres the website I decided to use:
 
 1. first I needed to make an api key to allow for the implementation of a routing machine. So I went to a website called [geoapify](https://www.geoapify.com/) and needed to sign up. So I signed up using github 
 
-2. Then I made an api key using 
+2. Then I made an api key by creating a seperate variable called key that defines the key as the api link 
 
 3. next, I followed the same steps as I did with the blog post instructions, such as adding the api key to javascript, including functions to fetch the given route. But 
 
