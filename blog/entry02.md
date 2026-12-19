@@ -7,7 +7,7 @@ In my last blog entry, I talked about how I was using leaflet to create a GPS fo
 
 ### Tinker 1
 
-My first tinker was to try installing a leaflet into my IDE. I first looked into the documentation for leaflets installation to transfer leaflets assets to my IDE. The first step just requires using an npm to install leaflet which looks like this: ``npm install leaflet@beta`` then the next step is to import the given classes into your javascript such as the leaflet map, tile layers, and the css from leaflet. You can also create CDN's using import maps but I decided to just implement the npm. You can build from the source of leaflet using  ``npm install`` and ``npm run build`` to build leaflet inside of your ide
+My first tinker was to try installing a leaflet into my IDE. I first looked into the documentation for leaflets installation to transfer leaflets assets to my IDE. The first step just requires using an npm to install leaflet which looks like this: ``npm install leaflet@beta`` then the next step is to import the given classes into your javascript such as the leaflet map, tile layers, and the css from leaflet. You can also create CDN's using import maps but I decided to just implement the npm. You can build from the source of leaflet using  ``npm install`` and ``npm run build`` to build leaflet inside of your ide.
 
 ```js
 // 1. import npm
@@ -172,9 +172,13 @@ the skills that I need to have in order to be successful in this project is **Ho
 ### Sources
 
 [leaflet installation](https://leafletjs.com/install.html)
+
 [how to install vite](https://vite.dev/)
+
 [dev.to](https://dev.to/geoapify-maps-api/how-to-visualize-and-style-routes-on-a-leaflet-map-4ljk#the-goal-professional-route-styling)
+
 [geoapify](https://www.geoapify.com/)
+
 [layer groups and layers](https://leafletjs.com/examples/layers-control/)
 
 [Previous](entry01.md) | [Next](entry03.md)
