@@ -10,27 +10,27 @@ L.tileLayer('https://tile.openstreetmap.org/{z}/{x}/{y}.png', {
   attribution: '&copy; OpenStreetMap contributors',
 }).addTo(map);
 
-L.marker([-49.8448, -73.8648]) // changing these given coordinates changed the position of the marker to the ocean!
+ L.marker([-49.8448, -73.8648])
 .addTo(map)
 .bindPopup('The Bronx')
 .openPopup();
 
-L.marker([40.6782, -73.9442]) // changing these given coordinates changed the position of the marker to the ocean!
+ L.marker([40.6782, -73.9442]) 
 .addTo(map)
 .bindPopup('Brooklyn')
 .openPopup();
 
-L.marker([40.7831, -73.9712]) // changing these given coordinates changed the position of the marker to the ocean!
+L.marker([40.7831, -73.9712]) 
 .addTo(map)
 .bindPopup('Manhattan')
 .openPopup();
 
-L.marker([40.7282, -73.7949]) // changing these given coordinates changed the position of the marker to the ocean!
+L.marker([40.7282, -73.7949]) 
 .addTo(map)
 .bindPopup('Queens')
 .openPopup();
 
-L.marker([40.7831, -73.9712]) // changing these given coordinates changed the position of the marker to the ocean!
+L.marker([40.7831, -73.9712]) 
 .addTo(map)
 .bindPopup('Staten Island')
 .openPopup();
